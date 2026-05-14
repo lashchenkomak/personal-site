@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Project — Maksym Lashchenko</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="light-theme">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">ML</a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html#about">About Me</a>
+                <a href="index.html#study">Education</a>
+                <a href="index.html#movies">Movies</a>
+                <a href="index.html#moods">Moods</a>
+                <a href="index.html#vienna">Vienna</a>
+                <a href="project.html">Project</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" type="button">Dark mode</button>
+                <button class="menu-toggle" id="menuToggle" type="button">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section project-hero">
+            <div class="container project-grid">
+                <div class="project-content">
+                    <p class="section-label">3D Project Page</p>
+                    <h1>My Favorite Educational Web Project</h1>
+                    <p>
+                        This page is dedicated to my personal website as a complete web project.
+                        The main idea of the project is to combine HTML, CSS, and JavaScript
+                        into one responsive website that can be published on GitHub Pages.
+                    </p>
+                    <p>
+                        The project demonstrates semantic HTML structure, responsive layout,
+                        theme switching, DOM manipulation, slideshow functionality, tables,
+                        cards, interactive buttons, and an embedded 3D model.
+                    </p>
+
+                    <div class="project-stats">
+                        <div>
+                            <span>Frontend</span>
+                            <strong>HTML/CSS/JS</strong>
+                        </div>
+                        <div>
+                            <span>Hosting</span>
+                            <strong>GitHub Pages</strong>
+                        </div>
+                        <div>
+                            <span>Design</span>
+                            <strong>Responsive</strong>
+                        </div>
+                    </div>
+
+                    <a href="index.html" class="btn btn-primary">Back to Home</a>
+                </div>
+
+                <div class="model-card">
+                    <model-viewer
+                        src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+                        alt="3D model"
+                        camera-controls
+                        auto-rotate
+                        shadow-intensity="1"
+                        ar
+                        class="model-viewer">
+                    </model-viewer>
+
+                    <p class="model-note">
+                        The 3D model is used as a demonstration object from the official Google model-viewer examples.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section alt-section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-label">Features</p>
+                    <h2>What Is Implemented in the Project</h2>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <h3>Responsive Layout</h3>
+                        <p>
+                            The website is displayed correctly on desktops, tablets, and mobile phones.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Two Themes</h3>
+                        <p>
+                            Light and dark theme switching is implemented with JavaScript.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>DOM and JavaScript</h3>
+                        <p>
+                            JavaScript is used for the menu, theme switching, and slideshow.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>3D Model</h3>
+                        <p>
+                            An interactive 3D model is embedded on the page using model-viewer.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Maksym Lashchenko</p>
+            <p>Personal Website Project</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
